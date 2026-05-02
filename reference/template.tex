@@ -1,0 +1,108 @@
+% cv-creator — LaTeX skeleton
+% This file defines formatting infrastructure only.
+% No real CV content should appear here.
+% The cv-creator skill writes content into a new .tex file based on this skeleton.
+
+\documentclass[11pt]{article}
+
+% ─── Packages ──────────────────────────────────────────────────────────────────
+\usepackage{fontspec}           % font loading via system fonts
+\usepackage[
+  top=0.5in, bottom=0.5in,
+  left=0.5in, right=0.5in
+]{geometry}
+\usepackage{titlesec}           % section heading customization
+\usepackage{enumitem}           % list spacing control
+\usepackage{setspace}           % line spacing control
+\usepackage{xcolor}             % color definitions
+\usepackage[hidelinks]{hyperref} % clickable links without colored boxes
+
+% ─── Colors ────────────────────────────────────────────────────────────────────
+\definecolor{navy}{HTML}{142D4B}
+
+% ─── Font ──────────────────────────────────────────────────────────────────────
+% Helvetica Neue preferred; falls back to system sans-serif if not installed
+\setmainfont[
+  BoldFont={Helvetica Neue Bold},
+  ItalicFont={Helvetica Neue Italic}
+]{Helvetica Neue}
+
+% If Helvetica Neue is not available, uncomment and use:
+% \setmainfont{Arial}
+
+% ─── Spacing ───────────────────────────────────────────────────────────────────
+\setstretch{1.05}
+
+% Section headings: {left}{before}{after}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+
+% List item spacing
+\setlist[itemize]{itemsep=1pt, parsep=0pt, topsep=1pt}
+
+% ─── Section heading style ─────────────────────────────────────────────────────
+\titleformat{\section}
+  {\color{navy}\normalfont\large\bfseries}
+  {}{0em}{}[\color{navy}\titlerule]
+
+% ─── Hyperlink color ───────────────────────────────────────────────────────────
+\hypersetup{
+  colorlinks=true,
+  urlcolor=navy,
+  linkcolor=navy
+}
+
+% ───────────────────────────────────────────────────────────────────────────────
+
+\begin{document}
+
+% HEADER
+% Full name (large, navy, bold) centered
+% Navy hairline rule
+% Contact line: city · email · phone
+% LinkedIn URL on line below
+%
+% Example:
+% {\centering\color{navy}\Huge\bfseries First Last\par}
+% {\color{navy}\hrule height 0.4pt}
+% \vspace{2pt}
+% {\centering\small\color{navy} City · email@example.com · +XX XXX XXX XXXX\par}
+% {\centering\small\color{navy}\href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile}\par}
+
+
+% POSITIONING SUMMARY
+% 2–3 lines. Present-tense declarative prose. No personal pronouns.
+% Makes a specific claim about who the user is and what they bring.
+%
+% \section*{}
+% \noindent [Summary text here]
+
+
+% EXPERIENCE
+%
+% \section{Experience}
+% [Role entries here]
+% Each entry: employer, date range, title, bullet list
+
+
+% LEADERSHIP & INITIATIVES
+%
+% \section{Leadership \& Initiatives}
+% [Self-initiated projects, ERG work, community roles]
+
+
+% SKILLS
+% Format as plain \noindent\textbf{Category:} lines — NOT itemize
+%
+% \section{Skills}
+% \noindent\textbf{Category 1:} skill, skill, skill \\[2pt]
+% \noindent\textbf{Category 2:} tool, tool, tool \\[2pt]
+% \noindent\textbf{Languages:} Language (level), Language (level)
+
+
+% EDUCATION
+%
+% \section{Education}
+% [Degree, institution, year]
+
+
+\end{document}
