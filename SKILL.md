@@ -285,7 +285,7 @@ Using Phase 2 framing decisions, active axes, and canonical narrative from
 entirely silent — no user prompts, no evaluation. Pure generation.
 
 For XYZ examples, strong and weak bullet references, and combining guidance, see
-[CONTENT_GUIDELINES_TEMPLATE.md](reference/CONTENT_GUIDELINES_TEMPLATE.md).
+[CONTENT_GUIDELINES_TEMPLATE.md](CONTENT_GUIDELINES_TEMPLATE.md).
 
 ### Positioning Summary
 
